@@ -1,0 +1,13 @@
+model,country,acc_6class,acc_normal_vs_damage
+simple_cnn,Czech,0.148,0.504
+simple_cnn,India,0.256,0.504
+simple_cnn,Japan,0.276,0.512
+simple_cnn,Norway,0.475,0.613
+resnet18,Czech,0.496,0.59
+resnet18,India,0.621,0.722
+resnet18,Japan,0.638,0.724
+resnet18,Norway,0.635,0.703
+mobilenet_v2,Czech,0.426,0.605
+mobilenet_v2,India,0.585,0.707
+mobilenet_v2,Japan,0.524,0.642
+mobilenet_v2,Norway,0.598,0.652

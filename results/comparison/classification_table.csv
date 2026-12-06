@@ -1,0 +1,4 @@
+model,test_accuracy,precision_macro,recall_macro,f1_macro,f1_weighted,train_time_sec,best_epoch,inference_ms_per_image,model_size_mb,params_millions
+simple_cnn,0.317,0.331,0.434,0.307,0.311,768.12,13,0.743,1.579,0.391
+resnet18,0.61,0.523,0.618,0.554,0.616,546.369,10,3.231,44.798,11.18
+mobilenet_v2,0.558,0.479,0.608,0.517,0.566,557.388,10,5.178,9.174,2.232
